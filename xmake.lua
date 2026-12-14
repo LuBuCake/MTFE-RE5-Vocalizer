@@ -13,6 +13,8 @@ target("Vocalizer")
     add_rules("commonlibre5.plugin", {
         name = "Vocalizer",
         author = "LuBuCake",
+        title = "Vocalizer",
+        description = "Character voice lines on hotkeys and in reaction to actions",
     })
     set_symbols("debug")
     add_files("src/**.cpp")

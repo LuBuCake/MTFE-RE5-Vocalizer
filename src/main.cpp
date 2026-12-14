@@ -17,7 +17,7 @@
 // healing the partner, reloading). The groups of lines are the ones of the original Vocalizer (version 1,
 // github.com/LuBuCake/MTFE-RE5-Vocalizer): each key cycles through its lines; the lines that depend on the partner
 // (name, death, what to ask for) are picked from the partner's character and equipped weapon. The responses are the
-// game's own code (see "the responses" below). Hotkeys in Extras > Special Settings > MODS > Vocalizer.
+// game's own code (see "the responses" below). Hotkeys in Play Game > Special Settings > Mods > Vocalizer.
 
 #include <RE/RE5.h>
 #include <MTFE/MTFE.h>
